@@ -1,4 +1,11 @@
-<div align="center">
+
+<p align="center">
+  https://img.shields.io/badge/Generative_AI-0891B2?style=for-the-badge
+  https://img.shields.io/badge/Agentic_AI-0E7490?style=for-the-badge
+  https://img.shields.io/badge/Microsoft_Foundry-0078D4?style=for-the-badge
+  https://img.shields.io/badge/MCP-164E63?style=for-the-badge
+  https://img.shields.io/badge/LLM_Evaluation-0891B2?style=for-the-badge
+</p><div align="center">
 
 # Hi, I'm Utkrisht Kumr
 
