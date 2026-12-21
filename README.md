@@ -6,6 +6,7 @@
 
 **Microsoft & GitHub Certified Technology Professional**
 
+
 https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge](https://www.linkedin.com/in/utkrisht-kumr-68b28548)
 https://img.shields.io/badge/GitHub-utkrisht--kashyap-181717?style=for-the-badge&logo=github&logoColor=white](https://github.com/utkrisht-kashyap)
 https://img.shields.io/badge/Microsoft-Certified-0078D4?style=for-the-badge
@@ -32,6 +33,7 @@ My current focus is developing secure, scalable and reliable enterprise AI solut
 
 ---
 
+
 ## Technical Expertise
 
 ### Generative AI & Agentic AI
@@ -42,7 +44,7 @@ https://img.shields.io/badge/Microsoft_Foundry-0078D4?style=for-the-badge
 https://img.shields.io/badge/Azure_OpenAI-005BA1?style=for-the-badge
 https://img.shields.io/badge/Model_Context_Protocol-164E63?style=for-the-badge
 https://img.shields.io/badge/RAG-155E75?style=for-the-badge
-![LLM Evaluation](https://img.shields.ioion-0891B2?style=for-the-badge
+https://img.shields.io/badge/LLM_Evaluation-0891B2?style=for-the-badge
 https://img.shields.io/badge/Prompt_Engineering-0E7490?style=for-the-badge
 https://img.shields.io/badge/Microsoft_Copilot-0078D4?style=for-the-badge
 https://img.shields.io/badge/Responsible_AI-164E63?style=for-the-badge
@@ -89,7 +91,7 @@ https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=w
 https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white
 https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge
 https://img.shields.io/badge/CI%2FCD-164E63?style=for-the-badge
-![Automated Testing](https://imgomated_Testing-0891B2?style=for-the-badge
+https://img.shields.io/badge/Automated_Testing-0891B2?style=for-the-badge
 
 ### Intelligent Automation
 
