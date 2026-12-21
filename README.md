@@ -1,4 +1,5 @@
-# Hi, I'm Utkrisht Kumr
+
+# Hi, I'm Utkrisht 
 
 ### Generative AI & Agentic AI | Azure Data Engineering | Cloud Engineering
 
@@ -7,6 +8,8 @@
 [LinkedIn](https://www.linkedin.com/in/utkrisht-kumr) | [GitHub](https://github.com/utkrisht-kashyap)
 
 *Building secure, reliable and intelligent solutions at the intersection of AI, cloud and data engineering.*
+
+---
 
 ---
 
@@ -131,22 +134,25 @@ https://www.linkedin.com/in/utkrisht-kumr
 | Intelligent Automation | Governed workflows and process optimization |
 
 ---
-
 ## Technical Writing
 
 ### Enterprise AI Engineering Article Series
 
 ### 01 - Building Enterprise AI Agents
 
-**Beyond Chatbots: Building Secure Enterprise AI Agents with Microsoft Foundry and MCP**
+**Status:** Published
 
-Exploring enterprise AI agent architecture, standardized tool integration, security and continuous evaluation.
+[Read the article on LinkedIn](https://www.linkedin.com/pulse/building-enterprise-ai-agents-utkrisht-kumr-r05vc)
 
-**Topics:** Agentic AI, Microsoft Foundry, MCP, Security and Evaluation.
+Exploring enterprise AI agent architecture, Microsoft Foundry, Model Context Protocol (MCP), secure tool integration and continuous evaluation.
+
+**Topics:** Agentic AI, Microsoft Foundry, MCP, AI Security and LLM Evaluation.
 
 ### 02 - Building Reliable AI
 
-**Beyond Prompt Engineering: Building Reliable AI with LLM Evaluation and Guardrails**
+**Status:** Scheduled
+
+Beyond Prompt Engineering: Building Reliable AI with LLM Evaluation and Guardrails.
 
 Exploring assertion-based evaluation, repeatability testing, root cause analysis and multi-layered AI guardrails.
 
@@ -154,13 +160,17 @@ Exploring assertion-based evaluation, repeatability testing, root cause analysis
 
 ### 03 - Building Secure RAG Systems
 
-**Beyond Vector Search: Building Secure RAG Systems for Enterprise AI**
+**Status:** Scheduled
+
+Beyond Vector Search: Building Secure RAG Systems for Enterprise AI.
 
 Exploring authorization-aware knowledge retrieval, data quality, grounding, source attribution and evaluation.
 
 **Topics:** RAG, Knowledge Retrieval, Authorization, Grounding and Evaluation.
 
-https://www.linkedin.com/in/utkrisht-kumr
+[Explore my technical articles on LinkedIn](https://www.linkedin.com/in/utkrisht-kumr)
+
+---
 
 ---
 
