@@ -1,4 +1,3 @@
-
 <div align="center">
 
 # Hi, I'm Utkrisht Kumr
@@ -43,7 +42,7 @@ https://img.shields.io/badge/Microsoft_Foundry-0078D4?style=for-the-badge
 https://img.shields.io/badge/Azure_OpenAI-005BA1?style=for-the-badge
 https://img.shields.io/badge/Model_Context_Protocol-164E63?style=for-the-badge
 https://img.shields.io/badge/RAG-155E75?style=for-the-badge
-https://img.shields.io/badge/LLM_Evaluation-0891B2?style=for-the-badge
+![LLM Evaluation](https://img.shields.ioion-0891B2?style=for-the-badge
 https://img.shields.io/badge/Prompt_Engineering-0E7490?style=for-the-badge
 https://img.shields.io/badge/Microsoft_Copilot-0078D4?style=for-the-badge
 https://img.shields.io/badge/Responsible_AI-164E63?style=for-the-badge
@@ -90,7 +89,7 @@ https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=w
 https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white
 https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge
 https://img.shields.io/badge/CI%2FCD-164E63?style=for-the-badge
-https://img.shields.io/badge/Automated_Testing-0891B2?style=for-the-badge
+![Automated Testing](https://imgomated_Testing-0891B2?style=for-the-badge
 
 ### Intelligent Automation
 
@@ -103,13 +102,13 @@ https://img.shields.io/badge/Microsoft_Dataverse-117865?style=for-the-badge
 
 ## Selected Professional Certifications
 
-| Certification | Exam | Specialization |
+| Certification | Credential | Specialization |
 |---|---|---|
-| Microsoft Certified: Azure AI Engineer Associate | AI-102 | AI Engineering |
-| Microsoft Certified: Azure Security Engineer Associate | AZ-500 | Cloud Security |
-| Microsoft Certified: Fabric Data Engineer Associate | DP-700 | Data Engineering |
-| Microsoft Certified: Fabric Analytics Engineer Associate | DP-600 | Analytics Engineering |
-| Microsoft 365 Certified: Copilot and Agent Administration Fundamentals | AB-900 | Enterprise AI Administration |
+| Microsoft Certified: Azure AI Engineer Associate | https://img.shields.io/badge/AI--102-0078D4?style=flat-square | AI Engineering |
+| Microsoft Certified: Azure Security Engineer Associate | https://img.shields.io/badge/AZ--500-0078D4?style=flat-square | Cloud Security |
+| Microsoft Certified: Fabric Data Engineer Associate | https://img.shields.io/badge/DP--700-117865?style=flat-square | Data Engineering |
+| Microsoft Certified: Fabric Analytics Engineer Associate | https://img.shields.io/badge/DP--600-117865?style=flat-square | Analytics Engineering |
+| Microsoft 365 Certified: Copilot and Agent Administration Fundamentals | https://img.shields.io/badge/AB--900-0891B2?style=flat-square | Enterprise AI Administration |
 
 Additional Microsoft and GitHub credentials are available on my LinkedIn profile.
 
@@ -135,19 +134,19 @@ Additional Microsoft and GitHub credentials are available on my LinkedIn profile
 
 ### Enterprise AI Engineering Article Series
 
-### 01 — Building Enterprise AI Agents
+### 01 - Building Enterprise AI Agents
 
 **Beyond Chatbots: Building Secure Enterprise AI Agents with Microsoft Foundry and MCP**
 
 Topics: Agentic AI, Microsoft Foundry, MCP, security and evaluation.
 
-### 02 — Building Reliable AI
+### 02 - Building Reliable AI
 
 **Beyond Prompt Engineering: Building Reliable AI with LLM Evaluation and Guardrails**
 
 Topics: LLM evaluation, regression testing, reliability and AI safety.
 
-### 03 — Building Secure RAG Systems
+### 03 - Building Secure RAG Systems
 
 **Beyond Vector Search: Building Secure RAG Systems for Enterprise AI**
 
@@ -199,7 +198,7 @@ Public portfolio examples are intended to use original implementations and publi
 ## Let's Connect
 
 https://img.shields.io/badge/LinkedIn-Utkrisht_Kumr-0077B5?style=for-the-badge](https://www.linkedin.com/in/utkrisht-kumr-68b28548)
-https://img.shields.io/badge/GitHub-utkrisht--kashyap-181717?style=for-the-badge&logo=github&logoColor=white](https://github.com/utkrisht-kashyap)
+[![GitHub](https://img.shields.io/badge/GitHub-utkrisht--kashyaple=for-the-badge&logo=github&logoColor=white](https://github.com/utkrisht-kashyap)
 
 <div align="center">
 
