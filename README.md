@@ -11,8 +11,6 @@
 
 ---
 
----
-
 ## About Me
 
 I am a Microsoft and GitHub-certified technology professional with 5+ years of experience across Generative AI, Agentic AI, Azure Data Engineering, cloud-native application development and intelligent automation.
@@ -169,8 +167,6 @@ Exploring authorization-aware knowledge retrieval, data quality, grounding, sour
 **Topics:** RAG, Knowledge Retrieval, Authorization, Grounding and Evaluation.
 
 [Explore my technical articles on LinkedIn](https://www.linkedin.com/in/utkrisht-kumr)
-
----
 
 ---
 
