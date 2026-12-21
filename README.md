@@ -1,26 +1,12 @@
-
-<p align="center">
-  https://img.shields.io/badge/Generative_AI-0891B2?style=for-the-badge
-  https://img.shields.io/badge/Agentic_AI-0E7490?style=for-the-badge
-  https://img.shields.io/badge/Microsoft_Foundry-0078D4?style=for-the-badge
-  https://img.shields.io/badge/MCP-164E63?style=for-the-badge
-  https://img.shields.io/badge/LLM_Evaluation-0891B2?style=for-the-badge
-</p><div align="center">
-
 # Hi, I'm Utkrisht Kumr
 
 ### Generative AI & Agentic AI | Azure Data Engineering | Cloud Engineering
 
 **Microsoft & GitHub Certified Technology Professional**
 
-
-https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge](https://www.linkedin.com/in/utkrisht-kumr-68b28548)
-https://img.shields.io/badge/GitHub-utkrisht--kashyap-181717?style=for-the-badge&logo=github&logoColor=white](https://github.com/utkrisht-kashyap)
-https://img.shields.io/badge/Microsoft-Certified-0078D4?style=for-the-badge
+[LinkedIn](https://www.linkedin.com/in/utkrisht-kumr) | [GitHub](https://github.com/utkrisht-kashyap)
 
 *Building secure, reliable and intelligent solutions at the intersection of AI, cloud and data engineering.*
-
-</div>
 
 ---
 
@@ -40,72 +26,79 @@ My current focus is developing secure, scalable and reliable enterprise AI solut
 
 ---
 
-
 ## Technical Expertise
 
 ### Generative AI & Agentic AI
 
-https://img.shields.io/badge/Generative_AI-0891B2?style=for-the-badge
-https://img.shields.io/badge/Agentic_AI-0E7490?style=for-the-badge
-https://img.shields.io/badge/Microsoft_Foundry-0078D4?style=for-the-badge
-https://img.shields.io/badge/Azure_OpenAI-005BA1?style=for-the-badge
-https://img.shields.io/badge/Model_Context_Protocol-164E63?style=for-the-badge
-https://img.shields.io/badge/RAG-155E75?style=for-the-badge
-https://img.shields.io/badge/LLM_Evaluation-0891B2?style=for-the-badge
-https://img.shields.io/badge/Prompt_Engineering-0E7490?style=for-the-badge
-https://img.shields.io/badge/Microsoft_Copilot-0078D4?style=for-the-badge
-https://img.shields.io/badge/Responsible_AI-164E63?style=for-the-badge
+- Generative AI
+- Agentic AI
+- Microsoft Foundry
+- Azure OpenAI
+- Large Language Models (LLMs)
+- Model Context Protocol (MCP)
+- Retrieval-Augmented Generation (RAG)
+- LLM Evaluation
+- Prompt Engineering
+- Microsoft Copilot
+- Responsible AI
 
 ### Azure & Cloud Engineering
 
-https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge
-https://img.shields.io/badge/Azure_Functions-0078D4?style=for-the-badge
-https://img.shields.io/badge/Azure_Logic_Apps-005BA1?style=for-the-badge
-https://img.shields.io/badge/Azure_Automation-005BA1?style=for-the-badge
-https://img.shields.io/badge/Azure_Cosmos_DB-0078D4?style=for-the-badge
-https://img.shields.io/badge/Azure_Blob_Storage-0E7490?style=for-the-badge
-https://img.shields.io/badge/Application_Insights-164E63?style=for-the-badge
-https://img.shields.io/badge/KQL-0891B2?style=for-the-badge
+- Microsoft Azure
+- Azure Functions
+- Azure Logic Apps
+- Azure Automation
+- Azure Cosmos DB
+- Azure Blob Storage
+- Azure Application Insights
+- Azure Monitor
+- Kusto Query Language (KQL)
 
 ### Data Engineering & Analytics
 
-https://img.shields.io/badge/Microsoft_Fabric-117865?style=for-the-badge
-https://img.shields.io/badge/Azure_Data_Factory-0078D4?style=for-the-badge
-https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white
-https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white
-https://img.shields.io/badge/PySpark-0E7490?style=for-the-badge
-https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white
-https://img.shields.io/badge/SQL-005BA1?style=for-the-badge
-https://img.shields.io/badge/Azure_Data_Lake-0078D4?style=for-the-badge
-https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge
-https://img.shields.io/badge/ETL%2FELT-164E63?style=for-the-badge
+- Microsoft Fabric
+- Azure Data Factory
+- Azure Databricks
+- Apache Spark
+- PySpark
+- Snowflake
+- SQL
+- Azure Data Lake Storage
+- Microsoft Power BI
+- ETL/ELT
+- Data Integration and Transformation
+- Lakehouse Architecture
 
 ### AI Security & Governance
 
-https://img.shields.io/badge/Microsoft_Entra_ID-0078D4?style=for-the-badge
-https://img.shields.io/badge/RBAC-155E75?style=for-the-badge
-https://img.shields.io/badge/Identity_%26_Access_Management-164E63?style=for-the-badge
-https://img.shields.io/badge/Azure_Key_Vault-005BA1?style=for-the-badge
-https://img.shields.io/badge/AI_Guardrails-0891B2?style=for-the-badge
-https://img.shields.io/badge/Cloud_Security-0E7490?style=for-the-badge
+- Microsoft Entra ID
+- Role-Based Access Control (RBAC)
+- Identity and Access Management (IAM)
+- Azure Key Vault
+- AI Guardrails
+- Cloud Security
+- Authorization-Aware Knowledge Retrieval
 
 ### Software Engineering & DevOps
 
-https://img.shields.io/badge/C%23-512BD4?style=for-the-badge
-https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white
-https://img.shields.io/badge/REST_APIs-0E7490?style=for-the-badge
-https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white
-https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white
-https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge
-https://img.shields.io/badge/CI%2FCD-164E63?style=for-the-badge
-https://img.shields.io/badge/Automated_Testing-0891B2?style=for-the-badge
+- C#
+- .NET
+- REST APIs
+- Git
+- GitHub
+- Azure DevOps
+- CI/CD
+- Automated Testing
+- Regression Testing
 
 ### Intelligent Automation
 
-https://img.shields.io/badge/Microsoft_Power_Platform-742774?style=for-the-badge
-https://img.shields.io/badge/Power_Automate-0066FF?style=for-the-badge
-https://img.shields.io/badge/Copilot_Studio-0078D4?style=for-the-badge
-https://img.shields.io/badge/Microsoft_Dataverse-117865?style=for-the-badge
+- Microsoft Power Platform
+- Power Automate
+- Microsoft Copilot Studio
+- Microsoft Dataverse
+- Workflow Automation
+- Business Process Automation
 
 ---
 
@@ -113,15 +106,15 @@ https://img.shields.io/badge/Microsoft_Dataverse-117865?style=for-the-badge
 
 | Certification | Credential | Specialization |
 |---|---|---|
-| Microsoft Certified: Azure AI Engineer Associate | https://img.shields.io/badge/AI--102-0078D4?style=flat-square | AI Engineering |
-| Microsoft Certified: Azure Security Engineer Associate | https://img.shields.io/badge/AZ--500-0078D4?style=flat-square | Cloud Security |
-| Microsoft Certified: Fabric Data Engineer Associate | https://img.shields.io/badge/DP--700-117865?style=flat-square | Data Engineering |
-| Microsoft Certified: Fabric Analytics Engineer Associate | https://img.shields.io/badge/DP--600-117865?style=flat-square | Analytics Engineering |
-| Microsoft 365 Certified: Copilot and Agent Administration Fundamentals | https://img.shields.io/badge/AB--900-0891B2?style=flat-square | Enterprise AI Administration |
+| Microsoft Certified: Azure AI Engineer Associate | AI-102 | AI Engineering |
+| Microsoft Certified: Azure Security Engineer Associate | AZ-500 | Cloud Security |
+| Microsoft Certified: Fabric Data Engineer Associate | DP-700 | Data Engineering |
+| Microsoft Certified: Fabric Analytics Engineer Associate | DP-600 | Analytics Engineering |
+| Microsoft 365 Certified: Copilot and Agent Administration Fundamentals | AB-900 | Enterprise AI Administration |
 
 Additional Microsoft and GitHub credentials are available on my LinkedIn profile.
 
-[View my professional profile and credentials](https://www.linkedin.com/in/utkrisht-kumr-68b28548)
+https://www.linkedin.com/in/utkrisht-kumr
 
 ---
 
@@ -147,21 +140,27 @@ Additional Microsoft and GitHub credentials are available on my LinkedIn profile
 
 **Beyond Chatbots: Building Secure Enterprise AI Agents with Microsoft Foundry and MCP**
 
-Topics: Agentic AI, Microsoft Foundry, MCP, security and evaluation.
+Exploring enterprise AI agent architecture, standardized tool integration, security and continuous evaluation.
+
+**Topics:** Agentic AI, Microsoft Foundry, MCP, Security and Evaluation.
 
 ### 02 - Building Reliable AI
 
 **Beyond Prompt Engineering: Building Reliable AI with LLM Evaluation and Guardrails**
 
-Topics: LLM evaluation, regression testing, reliability and AI safety.
+Exploring assertion-based evaluation, repeatability testing, root cause analysis and multi-layered AI guardrails.
+
+**Topics:** LLM Evaluation, Regression Testing, AI Reliability and AI Safety.
 
 ### 03 - Building Secure RAG Systems
 
 **Beyond Vector Search: Building Secure RAG Systems for Enterprise AI**
 
-Topics: Knowledge retrieval, authorization, grounding and evaluation.
+Exploring authorization-aware knowledge retrieval, data quality, grounding, source attribution and evaluation.
 
-[Explore my technical articles on LinkedIn](https://www.linkedin.com/in/utkrisht-kumr-68b28548)
+**Topics:** RAG, Knowledge Retrieval, Authorization, Grounding and Evaluation.
+
+https://www.linkedin.com/in/utkrisht-kumr
 
 ---
 
@@ -206,13 +205,11 @@ Public portfolio examples are intended to use original implementations and publi
 
 ## Let's Connect
 
-https://img.shields.io/badge/LinkedIn-Utkrisht_Kumr-0077B5?style=for-the-badge](https://www.linkedin.com/in/utkrisht-kumr-68b28548)
-[![GitHub](https://img.shields.io/badge/GitHub-utkrisht--kashyaple=for-the-badge&logo=github&logoColor=white](https://github.com/utkrisht-kashyap)
+- [LinkedIn - Utkrisht Kumr](https://www.linkedin.com/in/utkrisht-kumr)
+- [GitHub - utkrisht-kashyap](https://github.com/utkrisht-kashyap)
 
-<div align="center">
+---
 
 ### Learn. Build. Evaluate. Improve.
 
 *From Data Engineering to Agentic AI — building intelligent solutions with security and reliability at the core.*
-
-</div>
